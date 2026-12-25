@@ -22,8 +22,9 @@
       </nav>
       <div class="shop-tools">
         <form class="search-form" action="/tim-kiem" method="get">
-          <label for="tu_khoa">Tìm</label>
-          <input id="tu_khoa" name="tu_khoa" type="text" placeholder="Tìm kiếm..." required>
+          <!-- Dùng GET vì tìm kiếm chỉ lấy dữ liệu, giúp gắn từ khóa lên URL để dễ chia sẻ, lưu dấu trang và tải lại trang mà không bị cảnh báo gửi lại form. -->
+          <label for="tu-khoa">Tìm</label>
+          <input id="tu-khoa" name="tu_khoa" type="text" placeholder="Ô gấp, áo mưa" required>
           <button type="submit">Tìm</button>
         </form>
         <a class="cart-link" href="https://example.com/gio-hang">Giỏ hàng (2)</a>
